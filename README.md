@@ -1,16 +1,14 @@
 # 🧪 E-Commerce Website Automation Testing
 
-<p align="center">
-  <b>A beginner-level UI Automation Testing project using Selenium WebDriver, Java and TestNG.</b>
-</p>
 
 <p align="center">
-  ![Java](https://img.shields.io/badge/Java-22-orange?style=flat-square&logo=openjdk)
-  ![Selenium](https://img.shields.io/badge/Selenium-4.54-green?style=flat-square&logo=selenium)
-  ![TestNG](https://img.shields.io/badge/TestNG-7.11-red?style=flat-square)
-  ![Maven](https://img.shields.io/badge/Maven-Build-blue?style=flat-square&logo=apachemaven)
-  ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
+  <img src="https://img.shields.io/badge/Java-22-orange?style=for-the-badge&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Selenium-WebDriver-green?style=for-the-badge&logo=selenium" />
+  <img src="https://img.shields.io/badge/TestNG-Testing-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Maven-Build-blue?style=for-the-badge&logo=apachemaven" />
+  <img src="https://img.shields.io/badge/Status-In_Progress-yellow?style=for-the-badge" />
 </p>
+
 
 ---
 
